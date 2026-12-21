@@ -1,0 +1,24 @@
+{
+  "name": "pragmatic-player-js",
+  "version": "2.0.0",
+  "description": "Easy-to-customize responsive video player for YouTube and HTML5 videos. Available as a zero-dependency vanilla JavaScript version and a legacy jQuery version.",
+  "author": "Dmitry Sheiko",
+  "license": "MIT",
+  "homepage": "https://github.com/dsheiko/PragmaticPlayerJs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dsheiko/PragmaticPlayerJs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dsheiko/PragmaticPlayerJs/issues"
+  },
+  "keywords": [
+    "video-player",
+    "youtube",
+    "html5-video",
+    "responsive",
+    "vanilla-js",
+    "jquery"
+  ],
+  "main": "./pplayer/js/pplayer.js"
+}
